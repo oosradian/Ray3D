@@ -2,5 +2,5 @@
   <Configurations>
     <Platform Name="x64" />
   </Configurations>
-  <Project Path="Ray3D.vcxproj" />
+  <Project Path="Ray3D.vcxproj" Id="cbe63c23-425c-4764-90cb-71fdedcbd5d8" />
 </Solution>
